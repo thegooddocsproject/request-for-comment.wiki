@@ -2,8 +2,8 @@
 The purpose of this section is to provide an at-a-glance status of community's proposals in the [[https://github.com/thegooddocsproject/request-for-comment][RFC repository]].
 
 | RFC | Summary | Status | Target Approval Date | Next Steps |
-| 000 | RFC Process | Pre-draft | 8/4/2021 | Alyssa to create an initial draft of this proposal. |
+| 000 | RFC Process | Draft/In Discussion | 8/4/2021 | Alyssa to create an initial draft of this proposal. |
 | /001/ | /ZenHub for Coordination/ | /Approved/ | /7/7/2021/ | Implementation planning. |
-| 002 | "Cafe Procope" Blog | Draft/In Discussion | TBD | Pending acceptance of proposal for licensing of content (RFC-004). |
+| 002 | "Cafe Procope" Blog | Hold/Pending | TBD | Pending acceptance of proposal for licensing of content (RFC-004). |
 | 003 | Good Docs Project Google Workspace | Draft/In Discussion | 7/28/2021 | PSC to review/comment. |
 | 004 | Website Content Licensing Terms | Draft/In Discussion | 8/11/2021 | PSC to review and comment. |
