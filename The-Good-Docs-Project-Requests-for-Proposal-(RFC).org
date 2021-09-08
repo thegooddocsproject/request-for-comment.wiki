@@ -4,8 +4,8 @@ The purpose of this section is to provide an at-a-glance status of community's p
 | RFC | Summary | Status | Target Approval Date | Next Steps |
 | /000/ | /RFC Process/ | /Approved/ | /2021-08-25/ | /Approved./ |
 | /001/ | /ZenHub for Coordination/ | /Approved/ | /2021-07-07/ | /POC configuration./ |
-| /002/ | /"Cafe Procope" Blog/ | /Approved/ | /2021-09-01/ | Pending acceptance of proposal for licensing of content (RFC-004). |
+| /002/ | /\"Cafe Procope" Blog/ | /Approved/ | /2021-09-01/ | Pending acceptance of proposal for licensing of content (RFC-004). |
 | /003/ | /Good Docs Project Google Workspace/ | /Approved/ | /2021-08-18/ | /Approved./ |
-| 004 | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | Consensus reached on handling license requirements as well as code vs. content, ready for Final Review/Voting, targeting 8/25/2021 for approval. |
-| 005 | Template Contributing Process | Draft/In Discussion |  /2021-09-25/ | PR submitted, ready for initial community feedback/comments. |
-| 006 | Release Planning & Management Process | Draft/In Discussion | /2021-09-15/ | Draft ready for initial feedback. |
+| /004/ | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | /Consensus reached on handling license requirements as well as code vs. content, ready for Final Review/Voting, targeting 8/25/2021 for approval./ |
+| 005 | Template Contributing Process | Draft/In Discussion |  2021-09-22 | PR submitted, community feedback/comments incoming. |
+| 006 | Release Planning & Management Process | Draft/In Discussion | 2021-09-15 | PR submitted, community feedback/comments incoming. |
