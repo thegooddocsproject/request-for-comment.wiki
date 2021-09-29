@@ -8,6 +8,6 @@ The purpose of this section is to provide an at-a-glance status of community's p
 | /003/ | /Good Docs Project Google Workspace/ | /Approved/ | /2021-08-18/ | /Approved./ |
 | /004/ | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | /Approved./ |
 | /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ |
-| 006 | Release Planning & Management Process | Draft/In Discussion | 2021-09-22 | Updated based on community feedback through 2021-09-29. |
+| 006 | Release Planning & Management Process | Hold | 2021-10-06 | Updated based on community feedback through 2021-09-29, holding pending review of RFC-008. |
 | 007 | Glossaries Website and Accompanying Subdomain | Draft/In Discussion | 2021-10-06 | PR submitted, community feedback/comments incoming. |
 | 008 | Release Versioning & Branch Management | Draft WIP | 2021-10-06 | Targeting Oct. 6 for initial draft. |
