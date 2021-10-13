@@ -1,13 +1,13 @@
 * RFC Tracking
 The purpose of this section is to provide an at-a-glance status of community's proposals in the [[https://github.com/thegooddocsproject/request-for-comment][RFC repository]].
 
-| RFC | Summary | Status | Next Target Date | Next Steps |
-| /000/ | /RFC Process/ | /Approved/ | /2021-08-25/ | /Approved./ |
-| /001/ | /ZenHub for Coordination/ | /Approved/ | /2021-07-07/ | /POC configuration./ |
-| /002/ | /\"Cafe Procope" Blog/ | /Approved/ | /2021-09-01/ | /Approved./ |
-| /003/ | /Good Docs Project Google Workspace/ | /Approved/ | /2021-08-18/ | /Approved./ |
-| /004/ | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | /Approved./ |
-| /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ |
-| 006 | Release Planning & Management Process | Hold | 2021-10-06 | Updated based on community feedback through 2021-09-29, holding pending review of RFC-008. |
-| 007 | Glossaries Website and Accompanying Subdomain | Draft/In Discussion | 2021-10-06 | PR submitted, community feedback/comments incoming. |
-| 008 | Release Versioning & Branch Management | Draft WIP | 2021-10-06 | Targeting Oct. 6 for initial draft. |
+| RFC | Summary | Status | Next Target Date | Next Steps | Implementation Status |
+| /000/ | /RFC Process/ | /Approved/ | /2021-08-25/ | /Approved./ | Implemented/in use. |
+| /001/ | /ZenHub for Coordination/ | /Approved/ | /2021-07-07/ | /Approved./ | POC configuration. |
+| /002/ | /\"Cafe Procope" Blog/ | /Approved/ | /2021-09-01/ | /Approved./ | Infrastructure complete, team is generating content. |
+| /003/ | /Good Docs Project Google Workspace/ | /Approved/ | /2021-08-18/ | /Approved./ | Account created, currently training with team on use. |
+| /004/ | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | /Approved./ | Implemented/in use. |
+| /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ | |
+| 006 | Release Planning & Management Process | Hold | 2021-10-06 | Updated based on community feedback through 2021-09-29, holding pending review of RFC-008. | /N / A/ |
+| 007 | Glossaries Website and Accompanying Subdomain | Draft/In Discussion | 2021-10-20 | PR submitted, community feedback/comments incoming. | /N / A/ |
+| 008 | Release Versioning & Branch Management | Draft/In Discussion | 2021-10-20 | Targeting Oct. 20 for completed draft. | /N / A/ |
