@@ -10,4 +10,4 @@ The purpose of this section is to provide an at-a-glance status of community's p
 | /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ | |
 | 006 | Release Planning & Management Process | Hold | 2021-10-06 | Updated based on community feedback through 2021-09-29, holding pending review of RFC-008. | /N / A/ |
 | 007 | Glossaries Website and Accompanying Subdomain | /Approved/ | /2021-10-20/ | /Approved./  | /N / A/ |
-| 008 | Release Versioning & Branch Management | Draft/In Discussion | 2021-10-21 | Targeting Oct. 21 to release RFC draft. | /N / A/ |
+| 008 | Release Versioning & Branch Management | Draft/In Discussion | 2021-11-17 | Targeting Nov. 17 for initial comments/feedback. | /N / A/ |
