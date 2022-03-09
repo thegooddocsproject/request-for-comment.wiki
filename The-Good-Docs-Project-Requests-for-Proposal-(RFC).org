@@ -3,11 +3,12 @@ The purpose of this section is to provide an at-a-glance status of community's p
 
 | RFC | Summary | Status | Next Target Date | Next Steps | Implementation Status |
 | /000/ | /RFC Process/ | /Approved/ | /2021-08-25/ | /Approved./ | Implemented/in use. |
-| /001/ | /ZenHub for Coordination/ | /Approved/ | /2021-07-07/ | /Approved./ | POC configuration. |
+| /001/ | /ZenHub for Coordination/ | /Approved/ | /2021-07-07/ | /Approved./ | On hold pending implementation of RFC-009. |
 | /002/ | /\"Cafe Procope" Blog/ | /Approved/ | /2021-09-01/ | /Approved./ | Infrastructure complete, team is generating content. |
 | /003/ | /Good Docs Project Google Workspace/ | /Approved/ | /2021-08-18/ | /Approved./ | Account created, currently training with team on use. |
 | /004/ | /Website Content Licensing Terms/ | /Approved/ | /2021-09-01/ | /Approved./ | Implemented/in use. |
-| /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ | |
-| 006 | Release Planning & Management Process | Hold | 2021-10-06 | Updated based on community feedback through 2021-09-29, holding pending review of RFC-008. | /N / A/ |
-| 007 | Glossaries Website and Accompanying Subdomain | /Approved/ | /2021-10-20/ | /Approved./  | /N / A/ |
-| 008 | Release Versioning & Branch Management | Draft/In Discussion | 2021-11-17 | Targeting Nov. 17 for initial comments/feedback. | /N / A/ |
+| /005/ | /Template Contributing Process/ | /Approved/ |  2021-09-29 | /Approved/ | Implemented/in use. |
+| /006/ | Release Planning & Management Process | /Approved./ | 2022-03-02 | /Approved./ | Beginning use with the planning for [[https://github.com/thegooddocsproject/governance/wiki/Write-The-Docs-Portland-2022-Release][WTD Portland (2022-May)]]. |
+| /007/ | Glossaries Website and Accompanying Subdomain | /Approved/ | /2021-10-20/ | /Approved./  | [[https://thegooddocsproject.dev/docs/glossaries/][Sub-site launched]]. |
+| /008/ | Release Versioning & Branch Management | /Approved./ | 2022-03-02 | /Approved./ | Beginning use with the planning for [[https://github.com/thegooddocsproject/governance/wiki/Write-The-Docs-Portland-2022-Release][WTD Portland (2022-May)]]. |
+| /009/ | Migration to GitLab | /Approved./ | 2022-03-09 | /Approved./ | Pending after [[https://github.com/thegooddocsproject/governance/wiki/Write-The-Docs-Portland-2022-Release][WTD Portland (2022-May)]]. |
